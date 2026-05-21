@@ -1,0 +1,8 @@
+Options All -Indexes
+RewriteEngine On
+RewriteBase /Patients_API_System/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^api/(.+)$ api/index.php?request=$1 [QSA,L]
